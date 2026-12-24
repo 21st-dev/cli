@@ -8,6 +8,8 @@
 
 <h1 align="center">21st CLI</h1>
 
+<p align="center"><strong>Give your agent taste</strong></p>
+
 <p align="center">
   Find real interfaces, keep a Taste for your project, draw on a canvas
   and check what you built.
